@@ -115,5 +115,5 @@ Your puzzle answer was 6386.
 
 Both parts of this puzzle are complete! They provide two gold stars: **
 
+<img width="771" height="100" alt="image" src="https://github.com/user-attachments/assets/ee3b5c7d-0d3f-407c-8e9b-61dea6f3c3ab" />
 
-<img width="771" height="100" alt="image" src="https://github.com/user-attachments/assets/1945dde0-fb53-4e52-968f-416be9d11926" />
