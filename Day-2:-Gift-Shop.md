@@ -84,3 +84,6 @@ What do you get if you add up all of the invalid IDs using these new rules?
 Your puzzle answer was 20077272987.
 
 Both parts of this puzzle are complete! They provide two gold stars: **
+
+
+<img width="790" height="169" alt="image" src="https://github.com/user-attachments/assets/437ce7be-8a23-4a6d-92fd-4261c1adc18b" />
