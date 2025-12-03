@@ -69,3 +69,6 @@ What is the new total output joltage?
 Your puzzle answer was 172601598658203.
 
 Both parts of this puzzle are complete! They provide two gold stars: **
+
+
+<img width="781" height="197" alt="image" src="https://github.com/user-attachments/assets/a68de653-6bb4-41e1-b0ce-e4297deaab88" />
