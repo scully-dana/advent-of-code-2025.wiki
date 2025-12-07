@@ -35,7 +35,8 @@ Process the database file from the new inventory management system. How many of 
 
 Your puzzle answer was 775.
 
---- Part Two ---
+### --- Part Two ---
+
 The Elves start bringing their spoiled inventory to the trash chute at the back of the kitchen.
 
 So that they can stop bugging you when they get new inventory, the Elves would like to know all of the IDs that the fresh ingredient ID ranges consider to be fresh. An ingredient ID is still considered fresh if it is in any range.
